@@ -24,7 +24,7 @@ Repository Structure
 
 Learning Outcomes
 
-•Understanding C programming errors.
-•Learning file handling in C.
-•Using loops to manage multiple records.
-•Learning GitHub repository management.
+•Understanding C programming errors
+•Learning file handling in C
+•Using loops to manage multiple records
+•Learning GitHub repository management
