@@ -10,6 +10,8 @@ Student Details
 - Branch: Computer Science in Data Science
 - Institute Name: D. Y. Patil College of Engineering & Technology, Kolhapur, Maharashtra - 416006
 - Academic Year: 2026-2027
+
+  
 Repository Structure
 
 - assignment1_a.c - Syntax Error Debugging
@@ -19,9 +21,10 @@ Repository Structure
 - assignment3.c - Multiple Student Records
 - assignment5.c - AI Code Documentation
 
+
 Learning Outcomes
 
-- Understanding C Programming.
-- Debugging Programming Errors.
-- Learning File Handling.
-- Managing Files using GitHub.
+-Understanding C programming errors.
+-Learning file handling in C.
+-Using loops to manage multiple records.
+-Learning GitHub repository management.
